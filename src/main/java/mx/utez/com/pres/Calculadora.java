@@ -11,5 +11,8 @@ public class Calculadora {
     public double suma(){
         return numero1+numero2;
     }
+    public double resta(){
+        return numero1-numero2;
+    }
 }
 
